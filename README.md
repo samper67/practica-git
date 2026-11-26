@@ -1,2 +1,2 @@
-# Practica git
-Ibai Llanos es adicto al ozempic
+# Practica Git
+Aplicacion de ejemplo para la practica
